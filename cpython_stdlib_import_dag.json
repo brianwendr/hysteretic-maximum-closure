@@ -1,0 +1,4745 @@
+{
+  "metadata": {
+    "source": "CPython 3.12.13 standard-library Python sources",
+    "documentation": "https://docs.python.org/3.12/library/",
+    "license": "Python Software Foundation License Version 2",
+    "python_version": "3.12.13",
+    "construction": "AST import edges; tests and third-party packages excluded; SCC condensation; prerequisites first"
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "modules": [
+        "__future__"
+      ]
+    },
+    {
+      "id": 1,
+      "modules": [
+        "__hello__"
+      ]
+    },
+    {
+      "id": 2,
+      "modules": [
+        "__phello__"
+      ]
+    },
+    {
+      "id": 3,
+      "modules": [
+        "__phello__.spam"
+      ]
+    },
+    {
+      "id": 4,
+      "modules": [
+        "keyword"
+      ]
+    },
+    {
+      "id": 5,
+      "modules": [
+        "reprlib"
+      ]
+    },
+    {
+      "id": 6,
+      "modules": [
+        "re._casefix"
+      ]
+    },
+    {
+      "id": 7,
+      "modules": [
+        "re._constants"
+      ]
+    },
+    {
+      "id": 8,
+      "modules": [
+        "stat"
+      ]
+    },
+    {
+      "id": 9,
+      "modules": [
+        "encodings.aliases"
+      ]
+    },
+    {
+      "id": 10,
+      "modules": [
+        "struct"
+      ]
+    },
+    {
+      "id": 11,
+      "modules": [
+        "importlib._bootstrap"
+      ]
+    },
+    {
+      "id": 12,
+      "modules": [
+        "contextvars"
+      ]
+    },
+    {
+      "id": 13,
+      "modules": [
+        "bisect"
+      ]
+    },
+    {
+      "id": 14,
+      "modules": [
+        "_compat_pickle"
+      ]
+    },
+    {
+      "id": 15,
+      "modules": [
+        "email.errors"
+      ]
+    },
+    {
+      "id": 16,
+      "modules": [
+        "urllib"
+      ]
+    },
+    {
+      "id": 17,
+      "modules": [
+        "importlib.metadata._itertools"
+      ]
+    },
+    {
+      "id": 18,
+      "modules": [
+        "importlib.resources._itertools"
+      ]
+    },
+    {
+      "id": 19,
+      "modules": [
+        "token"
+      ]
+    },
+    {
+      "id": 20,
+      "modules": [
+        "opcode"
+      ]
+    },
+    {
+      "id": 21,
+      "modules": [
+        "asyncio.exceptions"
+      ]
+    },
+    {
+      "id": 22,
+      "modules": [
+        "xml.parsers.expat"
+      ]
+    },
+    {
+      "id": 23,
+      "modules": [
+        "xml.parsers"
+      ]
+    },
+    {
+      "id": 24,
+      "modules": [
+        "asyncio.protocols"
+      ]
+    },
+    {
+      "id": 25,
+      "modules": [
+        "asyncio.transports"
+      ]
+    },
+    {
+      "id": 26,
+      "modules": [
+        "pydoc_data.topics"
+      ]
+    },
+    {
+      "id": 27,
+      "modules": [
+        "html.entities"
+      ]
+    },
+    {
+      "id": 28,
+      "modules": [
+        "tty"
+      ]
+    },
+    {
+      "id": 29,
+      "modules": [
+        "_sysconfigdata__linux_x86_64-linux-gnu"
+      ]
+    },
+    {
+      "id": 30,
+      "modules": [
+        "colorsys"
+      ]
+    },
+    {
+      "id": 31,
+      "modules": [
+        "concurrent"
+      ]
+    },
+    {
+      "id": 32,
+      "modules": [
+        "ctypes.macholib"
+      ]
+    },
+    {
+      "id": 33,
+      "modules": [
+        "curses.has_key"
+      ]
+    },
+    {
+      "id": 34,
+      "modules": [
+        "curses.ascii"
+      ]
+    },
+    {
+      "id": 35,
+      "modules": [
+        "curses.panel"
+      ]
+    },
+    {
+      "id": 36,
+      "modules": [
+        "dbm.ndbm"
+      ]
+    },
+    {
+      "id": 37,
+      "modules": [
+        "dbm.gnu"
+      ]
+    },
+    {
+      "id": 38,
+      "modules": [
+        "email.mime"
+      ]
+    },
+    {
+      "id": 39,
+      "modules": [
+        "stringprep"
+      ]
+    },
+    {
+      "id": 40,
+      "modules": [
+        "idlelib"
+      ]
+    },
+    {
+      "id": 41,
+      "modules": [
+        "tkinter.constants"
+      ]
+    },
+    {
+      "id": 42,
+      "modules": [
+        "lib2to3.pgen2"
+      ]
+    },
+    {
+      "id": 43,
+      "modules": [
+        "lib2to3.pgen2.token"
+      ]
+    },
+    {
+      "id": 44,
+      "modules": [
+        "lib2to3.fixes"
+      ]
+    },
+    {
+      "id": 45,
+      "modules": [
+        "pydoc_data"
+      ]
+    },
+    {
+      "id": 46,
+      "modules": [
+        "sqlite3.dump"
+      ]
+    },
+    {
+      "id": 47,
+      "modules": [
+        "this"
+      ]
+    },
+    {
+      "id": 48,
+      "modules": [
+        "turtledemo"
+      ]
+    },
+    {
+      "id": 49,
+      "modules": [
+        "wsgiref"
+      ]
+    },
+    {
+      "id": 50,
+      "modules": [
+        "xml"
+      ]
+    },
+    {
+      "id": 51,
+      "modules": [
+        "xml.dom.NodeFilter"
+      ]
+    },
+    {
+      "id": 52,
+      "modules": [
+        "xml.sax._exceptions"
+      ]
+    },
+    {
+      "id": 53,
+      "modules": [
+        "xml.sax.handler"
+      ]
+    },
+    {
+      "id": 54,
+      "modules": [
+        "xml.etree"
+      ]
+    },
+    {
+      "id": 55,
+      "modules": [
+        "xmlrpc"
+      ]
+    },
+    {
+      "id": 56,
+      "modules": [
+        "codecs",
+        "encodings",
+        "encodings.mbcs"
+      ]
+    },
+    {
+      "id": 57,
+      "modules": [
+        "lib2to3.pgen2.parse"
+      ]
+    },
+    {
+      "id": 58,
+      "modules": [
+        "_aix_support",
+        "_collections_abc",
+        "_compression",
+        "_osx_support",
+        "_py_abc",
+        "_pydatetime",
+        "_pydecimal",
+        "_strptime",
+        "_threading_local",
+        "_weakrefset",
+        "abc",
+        "argparse",
+        "ast",
+        "asyncio",
+        "asyncio.base_events",
+        "asyncio.base_futures",
+        "asyncio.base_subprocess",
+        "asyncio.base_tasks",
+        "asyncio.constants",
+        "asyncio.coroutines",
+        "asyncio.events",
+        "asyncio.format_helpers",
+        "asyncio.futures",
+        "asyncio.locks",
+        "asyncio.log",
+        "asyncio.mixins",
+        "asyncio.proactor_events",
+        "asyncio.queues",
+        "asyncio.runners",
+        "asyncio.selector_events",
+        "asyncio.sslproto",
+        "asyncio.staggered",
+        "asyncio.streams",
+        "asyncio.subprocess",
+        "asyncio.taskgroups",
+        "asyncio.tasks",
+        "asyncio.threads",
+        "asyncio.timeouts",
+        "asyncio.trsock",
+        "asyncio.unix_events",
+        "asyncio.windows_events",
+        "asyncio.windows_utils",
+        "base64",
+        "bdb",
+        "bz2",
+        "calendar",
+        "cmd",
+        "code",
+        "codeop",
+        "collections",
+        "collections.abc",
+        "concurrent.futures",
+        "concurrent.futures._base",
+        "concurrent.futures.process",
+        "concurrent.futures.thread",
+        "contextlib",
+        "copy",
+        "copyreg",
+        "csv",
+        "ctypes",
+        "ctypes._endian",
+        "dataclasses",
+        "datetime",
+        "decimal",
+        "difflib",
+        "dis",
+        "doctest",
+        "email",
+        "email._encoded_words",
+        "email._header_value_parser",
+        "email._parseaddr",
+        "email._policybase",
+        "email.base64mime",
+        "email.charset",
+        "email.contentmanager",
+        "email.encoders",
+        "email.feedparser",
+        "email.generator",
+        "email.header",
+        "email.headerregistry",
+        "email.iterators",
+        "email.message",
+        "email.parser",
+        "email.policy",
+        "email.quoprimime",
+        "email.utils",
+        "enum",
+        "fnmatch",
+        "fractions",
+        "functools",
+        "genericpath",
+        "getopt",
+        "gettext",
+        "glob",
+        "gzip",
+        "hashlib",
+        "heapq",
+        "hmac",
+        "html",
+        "http",
+        "http.client",
+        "http.server",
+        "importlib",
+        "importlib._abc",
+        "importlib._bootstrap_external",
+        "importlib.abc",
+        "importlib.machinery",
+        "importlib.metadata",
+        "importlib.metadata._adapters",
+        "importlib.metadata._collections",
+        "importlib.metadata._functools",
+        "importlib.metadata._meta",
+        "importlib.metadata._text",
+        "importlib.readers",
+        "importlib.resources",
+        "importlib.resources._adapters",
+        "importlib.resources._common",
+        "importlib.resources._legacy",
+        "importlib.resources.abc",
+        "importlib.resources.readers",
+        "importlib.util",
+        "inspect",
+        "io",
+        "ipaddress",
+        "linecache",
+        "locale",
+        "logging",
+        "lzma",
+        "mimetypes",
+        "multiprocessing",
+        "multiprocessing.connection",
+        "multiprocessing.context",
+        "multiprocessing.dummy",
+        "multiprocessing.dummy.connection",
+        "multiprocessing.forkserver",
+        "multiprocessing.heap",
+        "multiprocessing.managers",
+        "multiprocessing.pool",
+        "multiprocessing.popen_fork",
+        "multiprocessing.popen_forkserver",
+        "multiprocessing.popen_spawn_posix",
+        "multiprocessing.popen_spawn_win32",
+        "multiprocessing.process",
+        "multiprocessing.queues",
+        "multiprocessing.reduction",
+        "multiprocessing.resource_sharer",
+        "multiprocessing.resource_tracker",
+        "multiprocessing.shared_memory",
+        "multiprocessing.sharedctypes",
+        "multiprocessing.spawn",
+        "multiprocessing.synchronize",
+        "multiprocessing.util",
+        "ntpath",
+        "numbers",
+        "operator",
+        "os",
+        "pathlib",
+        "pdb",
+        "pickle",
+        "pkgutil",
+        "platform",
+        "plistlib",
+        "posixpath",
+        "pprint",
+        "py_compile",
+        "pydoc",
+        "queue",
+        "quopri",
+        "random",
+        "re",
+        "re._compiler",
+        "re._parser",
+        "runpy",
+        "secrets",
+        "selectors",
+        "shlex",
+        "shutil",
+        "signal",
+        "socket",
+        "socketserver",
+        "ssl",
+        "statistics",
+        "string",
+        "subprocess",
+        "sysconfig",
+        "tarfile",
+        "tempfile",
+        "textwrap",
+        "threading",
+        "tokenize",
+        "traceback",
+        "tracemalloc",
+        "types",
+        "typing",
+        "unittest",
+        "unittest._log",
+        "unittest.async_case",
+        "unittest.case",
+        "unittest.loader",
+        "unittest.main",
+        "unittest.result",
+        "unittest.runner",
+        "unittest.signals",
+        "unittest.suite",
+        "unittest.util",
+        "urllib.parse",
+        "warnings",
+        "weakref",
+        "webbrowser",
+        "xmlrpc.client",
+        "zipfile",
+        "zipfile._path",
+        "zipfile._path.glob",
+        "zipimport"
+      ]
+    },
+    {
+      "id": 59,
+      "modules": [
+        "encodings.ascii"
+      ]
+    },
+    {
+      "id": 60,
+      "modules": [
+        "encodings.big5"
+      ]
+    },
+    {
+      "id": 61,
+      "modules": [
+        "encodings.big5hkscs"
+      ]
+    },
+    {
+      "id": 62,
+      "modules": [
+        "encodings.charmap"
+      ]
+    },
+    {
+      "id": 63,
+      "modules": [
+        "encodings.cp037"
+      ]
+    },
+    {
+      "id": 64,
+      "modules": [
+        "encodings.cp1006"
+      ]
+    },
+    {
+      "id": 65,
+      "modules": [
+        "encodings.cp1026"
+      ]
+    },
+    {
+      "id": 66,
+      "modules": [
+        "encodings.cp1125"
+      ]
+    },
+    {
+      "id": 67,
+      "modules": [
+        "encodings.cp1140"
+      ]
+    },
+    {
+      "id": 68,
+      "modules": [
+        "encodings.cp1250"
+      ]
+    },
+    {
+      "id": 69,
+      "modules": [
+        "encodings.cp1251"
+      ]
+    },
+    {
+      "id": 70,
+      "modules": [
+        "encodings.cp1252"
+      ]
+    },
+    {
+      "id": 71,
+      "modules": [
+        "encodings.cp1253"
+      ]
+    },
+    {
+      "id": 72,
+      "modules": [
+        "encodings.cp1254"
+      ]
+    },
+    {
+      "id": 73,
+      "modules": [
+        "encodings.cp1255"
+      ]
+    },
+    {
+      "id": 74,
+      "modules": [
+        "encodings.cp1256"
+      ]
+    },
+    {
+      "id": 75,
+      "modules": [
+        "encodings.cp1257"
+      ]
+    },
+    {
+      "id": 76,
+      "modules": [
+        "encodings.cp1258"
+      ]
+    },
+    {
+      "id": 77,
+      "modules": [
+        "encodings.cp273"
+      ]
+    },
+    {
+      "id": 78,
+      "modules": [
+        "encodings.cp424"
+      ]
+    },
+    {
+      "id": 79,
+      "modules": [
+        "encodings.cp437"
+      ]
+    },
+    {
+      "id": 80,
+      "modules": [
+        "encodings.cp500"
+      ]
+    },
+    {
+      "id": 81,
+      "modules": [
+        "encodings.cp720"
+      ]
+    },
+    {
+      "id": 82,
+      "modules": [
+        "encodings.cp737"
+      ]
+    },
+    {
+      "id": 83,
+      "modules": [
+        "encodings.cp775"
+      ]
+    },
+    {
+      "id": 84,
+      "modules": [
+        "encodings.cp850"
+      ]
+    },
+    {
+      "id": 85,
+      "modules": [
+        "encodings.cp852"
+      ]
+    },
+    {
+      "id": 86,
+      "modules": [
+        "encodings.cp855"
+      ]
+    },
+    {
+      "id": 87,
+      "modules": [
+        "encodings.cp856"
+      ]
+    },
+    {
+      "id": 88,
+      "modules": [
+        "encodings.cp857"
+      ]
+    },
+    {
+      "id": 89,
+      "modules": [
+        "encodings.cp858"
+      ]
+    },
+    {
+      "id": 90,
+      "modules": [
+        "encodings.cp860"
+      ]
+    },
+    {
+      "id": 91,
+      "modules": [
+        "encodings.cp861"
+      ]
+    },
+    {
+      "id": 92,
+      "modules": [
+        "encodings.cp862"
+      ]
+    },
+    {
+      "id": 93,
+      "modules": [
+        "encodings.cp863"
+      ]
+    },
+    {
+      "id": 94,
+      "modules": [
+        "encodings.cp864"
+      ]
+    },
+    {
+      "id": 95,
+      "modules": [
+        "encodings.cp865"
+      ]
+    },
+    {
+      "id": 96,
+      "modules": [
+        "encodings.cp866"
+      ]
+    },
+    {
+      "id": 97,
+      "modules": [
+        "encodings.cp869"
+      ]
+    },
+    {
+      "id": 98,
+      "modules": [
+        "encodings.cp874"
+      ]
+    },
+    {
+      "id": 99,
+      "modules": [
+        "encodings.cp875"
+      ]
+    },
+    {
+      "id": 100,
+      "modules": [
+        "encodings.cp932"
+      ]
+    },
+    {
+      "id": 101,
+      "modules": [
+        "encodings.cp949"
+      ]
+    },
+    {
+      "id": 102,
+      "modules": [
+        "encodings.cp950"
+      ]
+    },
+    {
+      "id": 103,
+      "modules": [
+        "encodings.euc_jis_2004"
+      ]
+    },
+    {
+      "id": 104,
+      "modules": [
+        "encodings.euc_jisx0213"
+      ]
+    },
+    {
+      "id": 105,
+      "modules": [
+        "encodings.euc_jp"
+      ]
+    },
+    {
+      "id": 106,
+      "modules": [
+        "encodings.euc_kr"
+      ]
+    },
+    {
+      "id": 107,
+      "modules": [
+        "encodings.gb18030"
+      ]
+    },
+    {
+      "id": 108,
+      "modules": [
+        "encodings.gb2312"
+      ]
+    },
+    {
+      "id": 109,
+      "modules": [
+        "encodings.gbk"
+      ]
+    },
+    {
+      "id": 110,
+      "modules": [
+        "encodings.hex_codec"
+      ]
+    },
+    {
+      "id": 111,
+      "modules": [
+        "encodings.hp_roman8"
+      ]
+    },
+    {
+      "id": 112,
+      "modules": [
+        "encodings.hz"
+      ]
+    },
+    {
+      "id": 113,
+      "modules": [
+        "encodings.iso2022_jp"
+      ]
+    },
+    {
+      "id": 114,
+      "modules": [
+        "encodings.iso2022_jp_1"
+      ]
+    },
+    {
+      "id": 115,
+      "modules": [
+        "encodings.iso2022_jp_2"
+      ]
+    },
+    {
+      "id": 116,
+      "modules": [
+        "encodings.iso2022_jp_2004"
+      ]
+    },
+    {
+      "id": 117,
+      "modules": [
+        "encodings.iso2022_jp_3"
+      ]
+    },
+    {
+      "id": 118,
+      "modules": [
+        "encodings.iso2022_jp_ext"
+      ]
+    },
+    {
+      "id": 119,
+      "modules": [
+        "encodings.iso2022_kr"
+      ]
+    },
+    {
+      "id": 120,
+      "modules": [
+        "encodings.iso8859_1"
+      ]
+    },
+    {
+      "id": 121,
+      "modules": [
+        "encodings.iso8859_10"
+      ]
+    },
+    {
+      "id": 122,
+      "modules": [
+        "encodings.iso8859_11"
+      ]
+    },
+    {
+      "id": 123,
+      "modules": [
+        "encodings.iso8859_13"
+      ]
+    },
+    {
+      "id": 124,
+      "modules": [
+        "encodings.iso8859_14"
+      ]
+    },
+    {
+      "id": 125,
+      "modules": [
+        "encodings.iso8859_15"
+      ]
+    },
+    {
+      "id": 126,
+      "modules": [
+        "encodings.iso8859_16"
+      ]
+    },
+    {
+      "id": 127,
+      "modules": [
+        "encodings.iso8859_2"
+      ]
+    },
+    {
+      "id": 128,
+      "modules": [
+        "encodings.iso8859_3"
+      ]
+    },
+    {
+      "id": 129,
+      "modules": [
+        "encodings.iso8859_4"
+      ]
+    },
+    {
+      "id": 130,
+      "modules": [
+        "encodings.iso8859_5"
+      ]
+    },
+    {
+      "id": 131,
+      "modules": [
+        "encodings.iso8859_6"
+      ]
+    },
+    {
+      "id": 132,
+      "modules": [
+        "encodings.iso8859_7"
+      ]
+    },
+    {
+      "id": 133,
+      "modules": [
+        "encodings.iso8859_8"
+      ]
+    },
+    {
+      "id": 134,
+      "modules": [
+        "encodings.iso8859_9"
+      ]
+    },
+    {
+      "id": 135,
+      "modules": [
+        "encodings.johab"
+      ]
+    },
+    {
+      "id": 136,
+      "modules": [
+        "encodings.koi8_r"
+      ]
+    },
+    {
+      "id": 137,
+      "modules": [
+        "encodings.koi8_t"
+      ]
+    },
+    {
+      "id": 138,
+      "modules": [
+        "encodings.koi8_u"
+      ]
+    },
+    {
+      "id": 139,
+      "modules": [
+        "encodings.kz1048"
+      ]
+    },
+    {
+      "id": 140,
+      "modules": [
+        "encodings.latin_1"
+      ]
+    },
+    {
+      "id": 141,
+      "modules": [
+        "encodings.mac_arabic"
+      ]
+    },
+    {
+      "id": 142,
+      "modules": [
+        "encodings.mac_croatian"
+      ]
+    },
+    {
+      "id": 143,
+      "modules": [
+        "encodings.mac_cyrillic"
+      ]
+    },
+    {
+      "id": 144,
+      "modules": [
+        "encodings.mac_farsi"
+      ]
+    },
+    {
+      "id": 145,
+      "modules": [
+        "encodings.mac_greek"
+      ]
+    },
+    {
+      "id": 146,
+      "modules": [
+        "encodings.mac_iceland"
+      ]
+    },
+    {
+      "id": 147,
+      "modules": [
+        "encodings.mac_latin2"
+      ]
+    },
+    {
+      "id": 148,
+      "modules": [
+        "encodings.mac_roman"
+      ]
+    },
+    {
+      "id": 149,
+      "modules": [
+        "encodings.mac_romanian"
+      ]
+    },
+    {
+      "id": 150,
+      "modules": [
+        "encodings.mac_turkish"
+      ]
+    },
+    {
+      "id": 151,
+      "modules": [
+        "encodings.oem"
+      ]
+    },
+    {
+      "id": 152,
+      "modules": [
+        "encodings.palmos"
+      ]
+    },
+    {
+      "id": 153,
+      "modules": [
+        "encodings.ptcp154"
+      ]
+    },
+    {
+      "id": 154,
+      "modules": [
+        "encodings.punycode"
+      ]
+    },
+    {
+      "id": 155,
+      "modules": [
+        "encodings.raw_unicode_escape"
+      ]
+    },
+    {
+      "id": 156,
+      "modules": [
+        "encodings.rot_13"
+      ]
+    },
+    {
+      "id": 157,
+      "modules": [
+        "encodings.shift_jis"
+      ]
+    },
+    {
+      "id": 158,
+      "modules": [
+        "encodings.shift_jis_2004"
+      ]
+    },
+    {
+      "id": 159,
+      "modules": [
+        "encodings.shift_jisx0213"
+      ]
+    },
+    {
+      "id": 160,
+      "modules": [
+        "encodings.tis_620"
+      ]
+    },
+    {
+      "id": 161,
+      "modules": [
+        "encodings.undefined"
+      ]
+    },
+    {
+      "id": 162,
+      "modules": [
+        "encodings.unicode_escape"
+      ]
+    },
+    {
+      "id": 163,
+      "modules": [
+        "encodings.utf_16"
+      ]
+    },
+    {
+      "id": 164,
+      "modules": [
+        "encodings.utf_16_be"
+      ]
+    },
+    {
+      "id": 165,
+      "modules": [
+        "encodings.utf_16_le"
+      ]
+    },
+    {
+      "id": 166,
+      "modules": [
+        "encodings.utf_32"
+      ]
+    },
+    {
+      "id": 167,
+      "modules": [
+        "encodings.utf_32_be"
+      ]
+    },
+    {
+      "id": 168,
+      "modules": [
+        "encodings.utf_32_le"
+      ]
+    },
+    {
+      "id": 169,
+      "modules": [
+        "encodings.utf_7"
+      ]
+    },
+    {
+      "id": 170,
+      "modules": [
+        "encodings.utf_8"
+      ]
+    },
+    {
+      "id": 171,
+      "modules": [
+        "encodings.utf_8_sig"
+      ]
+    },
+    {
+      "id": 172,
+      "modules": [
+        "encodings.zlib_codec"
+      ]
+    },
+    {
+      "id": 173,
+      "modules": [
+        "_markupbase"
+      ]
+    },
+    {
+      "id": 174,
+      "modules": [
+        "_pyio"
+      ]
+    },
+    {
+      "id": 175,
+      "modules": [
+        "_pylong"
+      ]
+    },
+    {
+      "id": 176,
+      "modules": [
+        "_sitebuiltins"
+      ]
+    },
+    {
+      "id": 177,
+      "modules": [
+        "chunk"
+      ]
+    },
+    {
+      "id": 178,
+      "modules": [
+        "antigravity"
+      ]
+    },
+    {
+      "id": 179,
+      "modules": [
+        "asyncio.__main__"
+      ]
+    },
+    {
+      "id": 180,
+      "modules": [
+        "pstats"
+      ]
+    },
+    {
+      "id": 181,
+      "modules": [
+        "optparse"
+      ]
+    },
+    {
+      "id": 182,
+      "modules": [
+        "cgi"
+      ]
+    },
+    {
+      "id": 183,
+      "modules": [
+        "cgitb"
+      ]
+    },
+    {
+      "id": 184,
+      "modules": [
+        "filecmp"
+      ]
+    },
+    {
+      "id": 185,
+      "modules": [
+        "config-3.12-x86_64-linux-gnu.python-config"
+      ]
+    },
+    {
+      "id": 186,
+      "modules": [
+        "configparser"
+      ]
+    },
+    {
+      "id": 187,
+      "modules": [
+        "crypt"
+      ]
+    },
+    {
+      "id": 188,
+      "modules": [
+        "ctypes._aix"
+      ]
+    },
+    {
+      "id": 189,
+      "modules": [
+        "ctypes.macholib.dylib"
+      ]
+    },
+    {
+      "id": 190,
+      "modules": [
+        "ctypes.macholib.framework"
+      ]
+    },
+    {
+      "id": 191,
+      "modules": [
+        "ctypes.wintypes"
+      ]
+    },
+    {
+      "id": 192,
+      "modules": [
+        "curses"
+      ]
+    },
+    {
+      "id": 193,
+      "modules": [
+        "dbm"
+      ]
+    },
+    {
+      "id": 194,
+      "modules": [
+        "dbm.dumb"
+      ]
+    },
+    {
+      "id": 195,
+      "modules": [
+        "email.mime.base"
+      ]
+    },
+    {
+      "id": 196,
+      "modules": [
+        "encodings.base64_codec"
+      ]
+    },
+    {
+      "id": 197,
+      "modules": [
+        "encodings.bz2_codec"
+      ]
+    },
+    {
+      "id": 198,
+      "modules": [
+        "encodings.idna"
+      ]
+    },
+    {
+      "id": 199,
+      "modules": [
+        "encodings.quopri_codec"
+      ]
+    },
+    {
+      "id": 200,
+      "modules": [
+        "encodings.uu_codec"
+      ]
+    },
+    {
+      "id": 201,
+      "modules": [
+        "ensurepip"
+      ]
+    },
+    {
+      "id": 202,
+      "modules": [
+        "fileinput"
+      ]
+    },
+    {
+      "id": 203,
+      "modules": [
+        "netrc"
+      ]
+    },
+    {
+      "id": 204,
+      "modules": [
+        "getpass"
+      ]
+    },
+    {
+      "id": 205,
+      "modules": [
+        "graphlib"
+      ]
+    },
+    {
+      "id": 206,
+      "modules": [
+        "nturl2path"
+      ]
+    },
+    {
+      "id": 207,
+      "modules": [
+        "urllib.response"
+      ]
+    },
+    {
+      "id": 208,
+      "modules": [
+        "http.cookies"
+      ]
+    },
+    {
+      "id": 209,
+      "modules": [
+        "tkinter"
+      ]
+    },
+    {
+      "id": 210,
+      "modules": [
+        "idlelib.delegator"
+      ]
+    },
+    {
+      "id": 211,
+      "modules": [
+        "idlelib.pyparse"
+      ]
+    },
+    {
+      "id": 212,
+      "modules": [
+        "idlelib.rpc"
+      ]
+    },
+    {
+      "id": 213,
+      "modules": [
+        "idlelib.autoexpand"
+      ]
+    },
+    {
+      "id": 214,
+      "modules": [
+        "pyclbr"
+      ]
+    },
+    {
+      "id": 215,
+      "modules": [
+        "idlelib.util"
+      ]
+    },
+    {
+      "id": 216,
+      "modules": [
+        "tabnanny"
+      ]
+    },
+    {
+      "id": 217,
+      "modules": [
+        "imghdr"
+      ]
+    },
+    {
+      "id": 218,
+      "modules": [
+        "importlib.resources.simple"
+      ]
+    },
+    {
+      "id": 219,
+      "modules": [
+        "json.scanner"
+      ]
+    },
+    {
+      "id": 220,
+      "modules": [
+        "json.encoder"
+      ]
+    },
+    {
+      "id": 221,
+      "modules": [
+        "lib2to3"
+      ]
+    },
+    {
+      "id": 222,
+      "modules": [
+        "lib2to3.pgen2.grammar"
+      ]
+    },
+    {
+      "id": 223,
+      "modules": [
+        "lib2to3.pgen2.tokenize"
+      ]
+    },
+    {
+      "id": 224,
+      "modules": [
+        "lib2to3.pgen2.literals"
+      ]
+    },
+    {
+      "id": 225,
+      "modules": [
+        "lib2to3.pgen2.conv"
+      ]
+    },
+    {
+      "id": 226,
+      "modules": [
+        "smtplib"
+      ]
+    },
+    {
+      "id": 227,
+      "modules": [
+        "mailbox"
+      ]
+    },
+    {
+      "id": 228,
+      "modules": [
+        "mailcap"
+      ]
+    },
+    {
+      "id": 229,
+      "modules": [
+        "modulefinder"
+      ]
+    },
+    {
+      "id": 230,
+      "modules": [
+        "pickletools"
+      ]
+    },
+    {
+      "id": 231,
+      "modules": [
+        "pipes"
+      ]
+    },
+    {
+      "id": 232,
+      "modules": [
+        "poplib"
+      ]
+    },
+    {
+      "id": 233,
+      "modules": [
+        "pty"
+      ]
+    },
+    {
+      "id": 234,
+      "modules": [
+        "rlcompleter"
+      ]
+    },
+    {
+      "id": 235,
+      "modules": [
+        "sched"
+      ]
+    },
+    {
+      "id": 236,
+      "modules": [
+        "uuid"
+      ]
+    },
+    {
+      "id": 237,
+      "modules": [
+        "sqlite3.dbapi2"
+      ]
+    },
+    {
+      "id": 238,
+      "modules": [
+        "sre_compile"
+      ]
+    },
+    {
+      "id": 239,
+      "modules": [
+        "sre_constants"
+      ]
+    },
+    {
+      "id": 240,
+      "modules": [
+        "sre_parse"
+      ]
+    },
+    {
+      "id": 241,
+      "modules": [
+        "sunau"
+      ]
+    },
+    {
+      "id": 242,
+      "modules": [
+        "symtable"
+      ]
+    },
+    {
+      "id": 243,
+      "modules": [
+        "telnetlib"
+      ]
+    },
+    {
+      "id": 244,
+      "modules": [
+        "timeit"
+      ]
+    },
+    {
+      "id": 245,
+      "modules": [
+        "tomllib._types"
+      ]
+    },
+    {
+      "id": 246,
+      "modules": [
+        "trace"
+      ]
+    },
+    {
+      "id": 247,
+      "modules": [
+        "unittest.__main__"
+      ]
+    },
+    {
+      "id": 248,
+      "modules": [
+        "unittest.mock"
+      ]
+    },
+    {
+      "id": 249,
+      "modules": [
+        "venv"
+      ]
+    },
+    {
+      "id": 250,
+      "modules": [
+        "wsgiref.headers"
+      ]
+    },
+    {
+      "id": 251,
+      "modules": [
+        "wsgiref.util"
+      ]
+    },
+    {
+      "id": 252,
+      "modules": [
+        "wsgiref.types"
+      ]
+    },
+    {
+      "id": 253,
+      "modules": [
+        "wsgiref.validate"
+      ]
+    },
+    {
+      "id": 254,
+      "modules": [
+        "xdrlib"
+      ]
+    },
+    {
+      "id": 255,
+      "modules": [
+        "xml.dom.domreg"
+      ]
+    },
+    {
+      "id": 256,
+      "modules": [
+        "xml.etree.ElementPath"
+      ]
+    },
+    {
+      "id": 257,
+      "modules": [
+        "xmlrpc.server"
+      ]
+    },
+    {
+      "id": 258,
+      "modules": [
+        "zipapp"
+      ]
+    },
+    {
+      "id": 259,
+      "modules": [
+        "zipfile.__main__"
+      ]
+    },
+    {
+      "id": 260,
+      "modules": [
+        "zoneinfo._common"
+      ]
+    },
+    {
+      "id": 261,
+      "modules": [
+        "zoneinfo._tzpath"
+      ]
+    },
+    {
+      "id": 262,
+      "modules": [
+        "html.parser"
+      ]
+    },
+    {
+      "id": 263,
+      "modules": [
+        "aifc"
+      ]
+    },
+    {
+      "id": 264,
+      "modules": [
+        "profile"
+      ]
+    },
+    {
+      "id": 265,
+      "modules": [
+        "uu"
+      ]
+    },
+    {
+      "id": 266,
+      "modules": [
+        "compileall"
+      ]
+    },
+    {
+      "id": 267,
+      "modules": [
+        "ctypes.macholib.dyld"
+      ]
+    },
+    {
+      "id": 268,
+      "modules": [
+        "curses.textpad"
+      ]
+    },
+    {
+      "id": 269,
+      "modules": [
+        "shelve"
+      ]
+    },
+    {
+      "id": 270,
+      "modules": [
+        "email.mime.nonmultipart"
+      ]
+    },
+    {
+      "id": 271,
+      "modules": [
+        "email.mime.multipart"
+      ]
+    },
+    {
+      "id": 272,
+      "modules": [
+        "ensurepip.__main__"
+      ]
+    },
+    {
+      "id": 273,
+      "modules": [
+        "ensurepip._uninstall"
+      ]
+    },
+    {
+      "id": 274,
+      "modules": [
+        "ftplib"
+      ]
+    },
+    {
+      "id": 275,
+      "modules": [
+        "nntplib"
+      ]
+    },
+    {
+      "id": 276,
+      "modules": [
+        "imaplib"
+      ]
+    },
+    {
+      "id": 277,
+      "modules": [
+        "urllib.error"
+      ]
+    },
+    {
+      "id": 278,
+      "modules": [
+        "idlelib.redirector"
+      ]
+    },
+    {
+      "id": 279,
+      "modules": [
+        "tkinter.font"
+      ]
+    },
+    {
+      "id": 280,
+      "modules": [
+        "idlelib.multicall"
+      ]
+    },
+    {
+      "id": 281,
+      "modules": [
+        "tkinter.ttk"
+      ]
+    },
+    {
+      "id": 282,
+      "modules": [
+        "tkinter.commondialog"
+      ]
+    },
+    {
+      "id": 283,
+      "modules": [
+        "idlelib.dynoption"
+      ]
+    },
+    {
+      "id": 284,
+      "modules": [
+        "tkinter.dialog"
+      ]
+    },
+    {
+      "id": 285,
+      "modules": [
+        "idlelib.tooltip"
+      ]
+    },
+    {
+      "id": 286,
+      "modules": [
+        "idlelib.window"
+      ]
+    },
+    {
+      "id": 287,
+      "modules": [
+        "idlelib.zoomheight"
+      ]
+    },
+    {
+      "id": 288,
+      "modules": [
+        "tkinter.__main__"
+      ]
+    },
+    {
+      "id": 289,
+      "modules": [
+        "tkinter.dnd"
+      ]
+    },
+    {
+      "id": 290,
+      "modules": [
+        "tkinter.scrolledtext"
+      ]
+    },
+    {
+      "id": 291,
+      "modules": [
+        "tkinter.tix"
+      ]
+    },
+    {
+      "id": 292,
+      "modules": [
+        "idlelib.hyperparser"
+      ]
+    },
+    {
+      "id": 293,
+      "modules": [
+        "idlelib.debugobj_r"
+      ]
+    },
+    {
+      "id": 294,
+      "modules": [
+        "importlib.simple"
+      ]
+    },
+    {
+      "id": 295,
+      "modules": [
+        "json",
+        "json.decoder"
+      ]
+    },
+    {
+      "id": 296,
+      "modules": [
+        "lib2to3.pgen2.pgen"
+      ]
+    },
+    {
+      "id": 297,
+      "modules": [
+        "logging.handlers"
+      ]
+    },
+    {
+      "id": 298,
+      "modules": [
+        "site"
+      ]
+    },
+    {
+      "id": 299,
+      "modules": [
+        "wave"
+      ]
+    },
+    {
+      "id": 300,
+      "modules": [
+        "sqlite3"
+      ]
+    },
+    {
+      "id": 301,
+      "modules": [
+        "tomllib._re"
+      ]
+    },
+    {
+      "id": 302,
+      "modules": [
+        "venv.__main__"
+      ]
+    },
+    {
+      "id": 303,
+      "modules": [
+        "wsgiref.handlers"
+      ]
+    },
+    {
+      "id": 304,
+      "modules": [
+        "xml.dom"
+      ]
+    },
+    {
+      "id": 305,
+      "modules": [
+        "xml.etree.ElementTree"
+      ]
+    },
+    {
+      "id": 306,
+      "modules": [
+        "zoneinfo",
+        "zoneinfo._zoneinfo"
+      ]
+    },
+    {
+      "id": 307,
+      "modules": [
+        "cProfile"
+      ]
+    },
+    {
+      "id": 308,
+      "modules": [
+        "ctypes.util"
+      ]
+    },
+    {
+      "id": 309,
+      "modules": [
+        "email.mime.application"
+      ]
+    },
+    {
+      "id": 310,
+      "modules": [
+        "email.mime.audio"
+      ]
+    },
+    {
+      "id": 311,
+      "modules": [
+        "email.mime.image"
+      ]
+    },
+    {
+      "id": 312,
+      "modules": [
+        "email.mime.message"
+      ]
+    },
+    {
+      "id": 313,
+      "modules": [
+        "email.mime.text"
+      ]
+    },
+    {
+      "id": 314,
+      "modules": [
+        "http.cookiejar",
+        "urllib.request"
+      ]
+    },
+    {
+      "id": 315,
+      "modules": [
+        "idlelib.percolator"
+      ]
+    },
+    {
+      "id": 316,
+      "modules": [
+        "idlelib.config"
+      ]
+    },
+    {
+      "id": 317,
+      "modules": [
+        "idlelib.statusbar"
+      ]
+    },
+    {
+      "id": 318,
+      "modules": [
+        "tkinter.messagebox"
+      ]
+    },
+    {
+      "id": 319,
+      "modules": [
+        "tkinter.colorchooser"
+      ]
+    },
+    {
+      "id": 320,
+      "modules": [
+        "idlelib.calltip_w"
+      ]
+    },
+    {
+      "id": 321,
+      "modules": [
+        "json.tool"
+      ]
+    },
+    {
+      "id": 322,
+      "modules": [
+        "lib2to3.pgen2.driver"
+      ]
+    },
+    {
+      "id": 323,
+      "modules": [
+        "logging.config"
+      ]
+    },
+    {
+      "id": 324,
+      "modules": [
+        "sndhdr"
+      ]
+    },
+    {
+      "id": 325,
+      "modules": [
+        "sqlite3.__main__"
+      ]
+    },
+    {
+      "id": 326,
+      "modules": [
+        "tomllib._parser"
+      ]
+    },
+    {
+      "id": 327,
+      "modules": [
+        "wsgiref.simple_server"
+      ]
+    },
+    {
+      "id": 328,
+      "modules": [
+        "xml.dom.minicompat"
+      ]
+    },
+    {
+      "id": 329,
+      "modules": [
+        "xml.etree.ElementInclude"
+      ]
+    },
+    {
+      "id": 330,
+      "modules": [
+        "xml.etree.cElementTree"
+      ]
+    },
+    {
+      "id": 331,
+      "modules": [
+        "urllib.robotparser"
+      ]
+    },
+    {
+      "id": 332,
+      "modules": [
+        "xml.sax",
+        "xml.sax.expatreader",
+        "xml.sax.saxutils",
+        "xml.sax.xmlreader"
+      ]
+    },
+    {
+      "id": 333,
+      "modules": [
+        "idlelib.undo"
+      ]
+    },
+    {
+      "id": 334,
+      "modules": [
+        "idlelib.colorizer"
+      ]
+    },
+    {
+      "id": 335,
+      "modules": [
+        "idlelib.mainmenu"
+      ]
+    },
+    {
+      "id": 336,
+      "modules": [
+        "idlelib.autocomplete",
+        "idlelib.autocomplete_w"
+      ]
+    },
+    {
+      "id": 337,
+      "modules": [
+        "idlelib.codecontext"
+      ]
+    },
+    {
+      "id": 338,
+      "modules": [
+        "idlelib.parenmatch"
+      ]
+    },
+    {
+      "id": 339,
+      "modules": [
+        "idlelib.tree"
+      ]
+    },
+    {
+      "id": 340,
+      "modules": [
+        "idlelib.history"
+      ]
+    },
+    {
+      "id": 341,
+      "modules": [
+        "idlelib.zzdummy"
+      ]
+    },
+    {
+      "id": 342,
+      "modules": [
+        "tkinter.simpledialog"
+      ]
+    },
+    {
+      "id": 343,
+      "modules": [
+        "idlelib.searchengine"
+      ]
+    },
+    {
+      "id": 344,
+      "modules": [
+        "idlelib.calltip"
+      ]
+    },
+    {
+      "id": 345,
+      "modules": [
+        "lib2to3.pygram",
+        "lib2to3.pytree"
+      ]
+    },
+    {
+      "id": 346,
+      "modules": [
+        "tomllib"
+      ]
+    },
+    {
+      "id": 347,
+      "modules": [
+        "xml.dom.expatbuilder",
+        "xml.dom.minidom",
+        "xml.dom.pulldom",
+        "xml.dom.xmlbuilder"
+      ]
+    },
+    {
+      "id": 348,
+      "modules": [
+        "idlelib.textview"
+      ]
+    },
+    {
+      "id": 349,
+      "modules": [
+        "idlelib.help"
+      ]
+    },
+    {
+      "id": 350,
+      "modules": [
+        "idlelib.debugobj"
+      ]
+    },
+    {
+      "id": 351,
+      "modules": [
+        "idlelib.config_key"
+      ]
+    },
+    {
+      "id": 352,
+      "modules": [
+        "idlelib.format"
+      ]
+    },
+    {
+      "id": 353,
+      "modules": [
+        "tkinter.filedialog"
+      ]
+    },
+    {
+      "id": 354,
+      "modules": [
+        "turtle"
+      ]
+    },
+    {
+      "id": 355,
+      "modules": [
+        "idlelib.searchbase"
+      ]
+    },
+    {
+      "id": 356,
+      "modules": [
+        "lib2to3.btm_utils"
+      ]
+    },
+    {
+      "id": 357,
+      "modules": [
+        "lib2to3.patcomp"
+      ]
+    },
+    {
+      "id": 358,
+      "modules": [
+        "idlelib.help_about"
+      ]
+    },
+    {
+      "id": 359,
+      "modules": [
+        "idlelib.query"
+      ]
+    },
+    {
+      "id": 360,
+      "modules": [
+        "idlelib.iomenu"
+      ]
+    },
+    {
+      "id": 361,
+      "modules": [
+        "turtledemo.__main__"
+      ]
+    },
+    {
+      "id": 362,
+      "modules": [
+        "turtledemo.bytedesign"
+      ]
+    },
+    {
+      "id": 363,
+      "modules": [
+        "turtledemo.chaos"
+      ]
+    },
+    {
+      "id": 364,
+      "modules": [
+        "turtledemo.clock"
+      ]
+    },
+    {
+      "id": 365,
+      "modules": [
+        "turtledemo.colormixer"
+      ]
+    },
+    {
+      "id": 366,
+      "modules": [
+        "turtledemo.forest"
+      ]
+    },
+    {
+      "id": 367,
+      "modules": [
+        "turtledemo.fractalcurves"
+      ]
+    },
+    {
+      "id": 368,
+      "modules": [
+        "turtledemo.lindenmayer"
+      ]
+    },
+    {
+      "id": 369,
+      "modules": [
+        "turtledemo.minimal_hanoi"
+      ]
+    },
+    {
+      "id": 370,
+      "modules": [
+        "turtledemo.nim"
+      ]
+    },
+    {
+      "id": 371,
+      "modules": [
+        "turtledemo.paint"
+      ]
+    },
+    {
+      "id": 372,
+      "modules": [
+        "turtledemo.peace"
+      ]
+    },
+    {
+      "id": 373,
+      "modules": [
+        "turtledemo.penrose"
+      ]
+    },
+    {
+      "id": 374,
+      "modules": [
+        "turtledemo.planet_and_moon"
+      ]
+    },
+    {
+      "id": 375,
+      "modules": [
+        "turtledemo.rosette"
+      ]
+    },
+    {
+      "id": 376,
+      "modules": [
+        "turtledemo.round_dance"
+      ]
+    },
+    {
+      "id": 377,
+      "modules": [
+        "turtledemo.sorting_animate"
+      ]
+    },
+    {
+      "id": 378,
+      "modules": [
+        "turtledemo.tree"
+      ]
+    },
+    {
+      "id": 379,
+      "modules": [
+        "turtledemo.two_canvases"
+      ]
+    },
+    {
+      "id": 380,
+      "modules": [
+        "turtledemo.yinyang"
+      ]
+    },
+    {
+      "id": 381,
+      "modules": [
+        "idlelib.replace"
+      ]
+    },
+    {
+      "id": 382,
+      "modules": [
+        "idlelib.search"
+      ]
+    },
+    {
+      "id": 383,
+      "modules": [
+        "lib2to3.btm_matcher"
+      ]
+    },
+    {
+      "id": 384,
+      "modules": [
+        "lib2to3.fixer_util"
+      ]
+    },
+    {
+      "id": 385,
+      "modules": [
+        "idlelib.configdialog",
+        "idlelib.macosx",
+        "idlelib.squeezer"
+      ]
+    },
+    {
+      "id": 386,
+      "modules": [
+        "lib2to3.refactor"
+      ]
+    },
+    {
+      "id": 387,
+      "modules": [
+        "lib2to3.fixer_base"
+      ]
+    },
+    {
+      "id": 388,
+      "modules": [
+        "idlelib.scrolledlist"
+      ]
+    },
+    {
+      "id": 389,
+      "modules": [
+        "idlelib.sidebar"
+      ]
+    },
+    {
+      "id": 390,
+      "modules": [
+        "lib2to3.main"
+      ]
+    },
+    {
+      "id": 391,
+      "modules": [
+        "lib2to3.fixes.fix_apply"
+      ]
+    },
+    {
+      "id": 392,
+      "modules": [
+        "lib2to3.fixes.fix_asserts"
+      ]
+    },
+    {
+      "id": 393,
+      "modules": [
+        "lib2to3.fixes.fix_basestring"
+      ]
+    },
+    {
+      "id": 394,
+      "modules": [
+        "lib2to3.fixes.fix_buffer"
+      ]
+    },
+    {
+      "id": 395,
+      "modules": [
+        "lib2to3.fixes.fix_dict"
+      ]
+    },
+    {
+      "id": 396,
+      "modules": [
+        "lib2to3.fixes.fix_except"
+      ]
+    },
+    {
+      "id": 397,
+      "modules": [
+        "lib2to3.fixes.fix_exec"
+      ]
+    },
+    {
+      "id": 398,
+      "modules": [
+        "lib2to3.fixes.fix_execfile"
+      ]
+    },
+    {
+      "id": 399,
+      "modules": [
+        "lib2to3.fixes.fix_exitfunc"
+      ]
+    },
+    {
+      "id": 400,
+      "modules": [
+        "lib2to3.fixes.fix_filter"
+      ]
+    },
+    {
+      "id": 401,
+      "modules": [
+        "lib2to3.fixes.fix_funcattrs"
+      ]
+    },
+    {
+      "id": 402,
+      "modules": [
+        "lib2to3.fixes.fix_future"
+      ]
+    },
+    {
+      "id": 403,
+      "modules": [
+        "lib2to3.fixes.fix_getcwdu"
+      ]
+    },
+    {
+      "id": 404,
+      "modules": [
+        "lib2to3.fixes.fix_has_key"
+      ]
+    },
+    {
+      "id": 405,
+      "modules": [
+        "lib2to3.fixes.fix_idioms"
+      ]
+    },
+    {
+      "id": 406,
+      "modules": [
+        "lib2to3.fixes.fix_import"
+      ]
+    },
+    {
+      "id": 407,
+      "modules": [
+        "lib2to3.fixes.fix_imports"
+      ]
+    },
+    {
+      "id": 408,
+      "modules": [
+        "lib2to3.fixes.fix_input"
+      ]
+    },
+    {
+      "id": 409,
+      "modules": [
+        "lib2to3.fixes.fix_intern"
+      ]
+    },
+    {
+      "id": 410,
+      "modules": [
+        "lib2to3.fixes.fix_isinstance"
+      ]
+    },
+    {
+      "id": 411,
+      "modules": [
+        "lib2to3.fixes.fix_itertools"
+      ]
+    },
+    {
+      "id": 412,
+      "modules": [
+        "lib2to3.fixes.fix_itertools_imports"
+      ]
+    },
+    {
+      "id": 413,
+      "modules": [
+        "lib2to3.fixes.fix_long"
+      ]
+    },
+    {
+      "id": 414,
+      "modules": [
+        "lib2to3.fixes.fix_map"
+      ]
+    },
+    {
+      "id": 415,
+      "modules": [
+        "lib2to3.fixes.fix_metaclass"
+      ]
+    },
+    {
+      "id": 416,
+      "modules": [
+        "lib2to3.fixes.fix_methodattrs"
+      ]
+    },
+    {
+      "id": 417,
+      "modules": [
+        "lib2to3.fixes.fix_ne"
+      ]
+    },
+    {
+      "id": 418,
+      "modules": [
+        "lib2to3.fixes.fix_next"
+      ]
+    },
+    {
+      "id": 419,
+      "modules": [
+        "lib2to3.fixes.fix_nonzero"
+      ]
+    },
+    {
+      "id": 420,
+      "modules": [
+        "lib2to3.fixes.fix_numliterals"
+      ]
+    },
+    {
+      "id": 421,
+      "modules": [
+        "lib2to3.fixes.fix_operator"
+      ]
+    },
+    {
+      "id": 422,
+      "modules": [
+        "lib2to3.fixes.fix_paren"
+      ]
+    },
+    {
+      "id": 423,
+      "modules": [
+        "lib2to3.fixes.fix_print"
+      ]
+    },
+    {
+      "id": 424,
+      "modules": [
+        "lib2to3.fixes.fix_raise"
+      ]
+    },
+    {
+      "id": 425,
+      "modules": [
+        "lib2to3.fixes.fix_raw_input"
+      ]
+    },
+    {
+      "id": 426,
+      "modules": [
+        "lib2to3.fixes.fix_reduce"
+      ]
+    },
+    {
+      "id": 427,
+      "modules": [
+        "lib2to3.fixes.fix_reload"
+      ]
+    },
+    {
+      "id": 428,
+      "modules": [
+        "lib2to3.fixes.fix_renames"
+      ]
+    },
+    {
+      "id": 429,
+      "modules": [
+        "lib2to3.fixes.fix_repr"
+      ]
+    },
+    {
+      "id": 430,
+      "modules": [
+        "lib2to3.fixes.fix_set_literal"
+      ]
+    },
+    {
+      "id": 431,
+      "modules": [
+        "lib2to3.fixes.fix_standarderror"
+      ]
+    },
+    {
+      "id": 432,
+      "modules": [
+        "lib2to3.fixes.fix_sys_exc"
+      ]
+    },
+    {
+      "id": 433,
+      "modules": [
+        "lib2to3.fixes.fix_throw"
+      ]
+    },
+    {
+      "id": 434,
+      "modules": [
+        "lib2to3.fixes.fix_tuple_params"
+      ]
+    },
+    {
+      "id": 435,
+      "modules": [
+        "lib2to3.fixes.fix_types"
+      ]
+    },
+    {
+      "id": 436,
+      "modules": [
+        "lib2to3.fixes.fix_unicode"
+      ]
+    },
+    {
+      "id": 437,
+      "modules": [
+        "lib2to3.fixes.fix_ws_comma"
+      ]
+    },
+    {
+      "id": 438,
+      "modules": [
+        "lib2to3.fixes.fix_xrange"
+      ]
+    },
+    {
+      "id": 439,
+      "modules": [
+        "lib2to3.fixes.fix_xreadlines"
+      ]
+    },
+    {
+      "id": 440,
+      "modules": [
+        "lib2to3.fixes.fix_zip"
+      ]
+    },
+    {
+      "id": 441,
+      "modules": [
+        "idlelib.debugger"
+      ]
+    },
+    {
+      "id": 442,
+      "modules": [
+        "lib2to3.__main__"
+      ]
+    },
+    {
+      "id": 443,
+      "modules": [
+        "lib2to3.fixes.fix_imports2"
+      ]
+    },
+    {
+      "id": 444,
+      "modules": [
+        "lib2to3.fixes.fix_urllib"
+      ]
+    },
+    {
+      "id": 445,
+      "modules": [
+        "idlelib.debugger_r"
+      ]
+    },
+    {
+      "id": 446,
+      "modules": [
+        "idlelib.browser",
+        "idlelib.editor",
+        "idlelib.filelist",
+        "idlelib.grep",
+        "idlelib.outwin",
+        "idlelib.pathbrowser",
+        "idlelib.pyshell",
+        "idlelib.run",
+        "idlelib.runscript",
+        "idlelib.stackviewer"
+      ]
+    },
+    {
+      "id": 447,
+      "modules": [
+        "idlelib.__main__"
+      ]
+    },
+    {
+      "id": 448,
+      "modules": [
+        "idlelib.idle"
+      ]
+    }
+  ],
+  "parents": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      9
+    ],
+    [
+      42,
+      43
+    ],
+    [
+      0,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      56
+    ],
+    [
+      58
+    ],
+    [
+      8,
+      56,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      10,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      12,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      4,
+      58
+    ],
+    [
+      8,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      33,
+      58
+    ],
+    [
+      10,
+      36,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      56,
+      58
+    ],
+    [
+      56,
+      58
+    ],
+    [
+      39,
+      56,
+      58
+    ],
+    [
+      56,
+      58
+    ],
+    [
+      56,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      8,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      41,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      10,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      42,
+      43,
+      58
+    ],
+    [
+      42,
+      43,
+      56,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      10,
+      56,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      28,
+      58
+    ],
+    [
+      4,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      7,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      19,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      10,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58
+    ],
+    [
+      8,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      10,
+      58
+    ],
+    [
+      58
+    ],
+    [
+      58,
+      173
+    ],
+    [
+      10,
+      58,
+      177
+    ],
+    [
+      58,
+      180,
+      181
+    ],
+    [
+      58,
+      181
+    ],
+    [
+      10,
+      58,
+      184
+    ],
+    [
+      58,
+      189,
+      190
+    ],
+    [
+      34,
+      192
+    ],
+    [
+      58,
+      193
+    ],
+    [
+      15,
+      58,
+      195
+    ],
+    [
+      195
+    ],
+    [
+      201
+    ],
+    [
+      58,
+      201
+    ],
+    [
+      58,
+      203
+    ],
+    [
+      58,
+      203
+    ],
+    [
+      58,
+      204
+    ],
+    [
+      58,
+      207
+    ],
+    [
+      40,
+      58,
+      209
+    ],
+    [
+      209
+    ],
+    [
+      40,
+      58,
+      209
+    ],
+    [
+      209
+    ],
+    [
+      209
+    ],
+    [
+      40,
+      209
+    ],
+    [
+      209
+    ],
+    [
+      40,
+      58,
+      209
+    ],
+    [
+      58,
+      209
+    ],
+    [
+      58,
+      209
+    ],
+    [
+      209
+    ],
+    [
+      209
+    ],
+    [
+      41,
+      209
+    ],
+    [
+      58,
+      209
+    ],
+    [
+      4,
+      40,
+      58,
+      211
+    ],
+    [
+      40,
+      58,
+      212
+    ],
+    [
+      218
+    ],
+    [
+      56,
+      58,
+      219,
+      220
+    ],
+    [
+      42,
+      43,
+      222,
+      223
+    ],
+    [
+      8,
+      10,
+      58,
+      226
+    ],
+    [
+      8,
+      58,
+      176,
+      234
+    ],
+    [
+      10,
+      58,
+      236
+    ],
+    [
+      58,
+      237
+    ],
+    [
+      0,
+      58,
+      245
+    ],
+    [
+      249
+    ],
+    [
+      58,
+      250,
+      251
+    ],
+    [
+      255
+    ],
+    [
+      22,
+      23,
+      54,
+      58,
+      256
+    ],
+    [
+      13,
+      58,
+      260,
+      261
+    ],
+    [
+      58,
+      180,
+      181,
+      264
+    ],
+    [
+      10,
+      58,
+      188,
+      267
+    ],
+    [
+      58,
+      270
+    ],
+    [
+      58,
+      270
+    ],
+    [
+      58,
+      270
+    ],
+    [
+      58,
+      270
+    ],
+    [
+      270
+    ],
+    [
+      13,
+      58,
+      204,
+      206,
+      207,
+      274,
+      277
+    ],
+    [
+      40,
+      58,
+      209,
+      210,
+      278
+    ],
+    [
+      40,
+      58,
+      186,
+      279
+    ],
+    [
+      40,
+      58,
+      209,
+      281
+    ],
+    [
+      282
+    ],
+    [
+      282
+    ],
+    [
+      40,
+      58,
+      209,
+      285
+    ],
+    [
+      58,
+      295
+    ],
+    [
+      42,
+      43,
+      57,
+      58,
+      222,
+      223,
+      296
+    ],
+    [
+      10,
+      58,
+      186,
+      295,
+      297
+    ],
+    [
+      58,
+      263,
+      299
+    ],
+    [
+      58,
+      300
+    ],
+    [
+      0,
+      58,
+      245,
+      301
+    ],
+    [
+      58,
+      303
+    ],
+    [
+      304
+    ],
+    [
+      54,
+      58,
+      305
+    ],
+    [
+      305
+    ],
+    [
+      58,
+      277,
+      314
+    ],
+    [
+      22,
+      23,
+      52,
+      53,
+      56,
+      58,
+      314
+    ],
+    [
+      40,
+      58,
+      209,
+      210,
+      315
+    ],
+    [
+      4,
+      40,
+      58,
+      209,
+      210,
+      315,
+      316
+    ],
+    [
+      58,
+      316
+    ],
+    [
+      4,
+      40,
+      58,
+      209,
+      280,
+      281,
+      292,
+      316
+    ],
+    [
+      41,
+      58,
+      209,
+      316
+    ],
+    [
+      58,
+      292,
+      316
+    ],
+    [
+      40,
+      58,
+      209,
+      281,
+      287,
+      316
+    ],
+    [
+      58,
+      316
+    ],
+    [
+      58,
+      316
+    ],
+    [
+      209,
+      318
+    ],
+    [
+      58,
+      209,
+      318
+    ],
+    [
+      40,
+      58,
+      292,
+      320
+    ],
+    [
+      42,
+      43,
+      58,
+      221,
+      322
+    ],
+    [
+      326
+    ],
+    [
+      22,
+      23,
+      51,
+      53,
+      58,
+      255,
+      304,
+      314,
+      328,
+      332
+    ],
+    [
+      40,
+      58,
+      209,
+      281,
+      318,
+      334
+    ],
+    [
+      40,
+      58,
+      209,
+      262,
+      279,
+      281,
+      316,
+      334
+    ],
+    [
+      5,
+      40,
+      58,
+      209,
+      339
+    ],
+    [
+      40,
+      58,
+      209,
+      281,
+      318,
+      342
+    ],
+    [
+      58,
+      316,
+      318,
+      342
+    ],
+    [
+      58,
+      209,
+      282,
+      284,
+      342
+    ],
+    [
+      58,
+      209,
+      342
+    ],
+    [
+      40,
+      58,
+      209,
+      281,
+      342,
+      343
+    ],
+    [
+      42,
+      43,
+      221,
+      222,
+      345
+    ],
+    [
+      42,
+      43,
+      57,
+      58,
+      221,
+      222,
+      223,
+      224,
+      322,
+      345
+    ],
+    [
+      40,
+      58,
+      209,
+      348
+    ],
+    [
+      40,
+      58,
+      209,
+      279,
+      281,
+      342,
+      353
+    ],
+    [
+      40,
+      58,
+      209,
+      215,
+      316,
+      318,
+      342,
+      353
+    ],
+    [
+      48,
+      58,
+      209,
+      215,
+      315,
+      334,
+      348,
+      354
+    ],
+    [
+      354
+    ],
+    [
+      354
+    ],
+    [
+      58,
+      354
+    ],
+    [
+      354
+    ],
+    [
+      58,
+      354
+    ],
+    [
+      354
+    ],
+    [
+      354
+    ],
+    [
+      354
+    ],
+    [
+      58,
+      354
+    ],
+    [
+      354
+    ],
+    [
+      354
+    ],
+    [
+      354
+    ],
+    [
+      354
+    ],
+    [
+      354
+    ],
+    [
+      354
+    ],
+    [
+      58,
+      354
+    ],
+    [
+      354
+    ],
+    [
+      354
+    ],
+    [
+      354
+    ],
+    [
+      40,
+      58,
+      209,
+      281,
+      343,
+      355
+    ],
+    [
+      40,
+      58,
+      209,
+      281,
+      343,
+      355
+    ],
+    [
+      58,
+      221,
+      345,
+      356
+    ],
+    [
+      42,
+      43,
+      221,
+      345,
+      357
+    ],
+    [
+      40,
+      58,
+      209,
+      279,
+      281,
+      283,
+      285,
+      286,
+      316,
+      318,
+      319,
+      335,
+      336,
+      337,
+      338,
+      348,
+      349,
+      351,
+      352,
+      358,
+      359
+    ],
+    [
+      42,
+      43,
+      58,
+      221,
+      223,
+      322,
+      345,
+      383,
+      384
+    ],
+    [
+      221,
+      345,
+      357,
+      384
+    ],
+    [
+      40,
+      58,
+      209,
+      281,
+      385
+    ],
+    [
+      40,
+      58,
+      209,
+      210,
+      279,
+      316,
+      385
+    ],
+    [
+      0,
+      58,
+      181,
+      221,
+      386
+    ],
+    [
+      42,
+      43,
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      345,
+      357,
+      384,
+      387
+    ],
+    [
+      42,
+      43,
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      58,
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      357,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      42,
+      43,
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      42,
+      43,
+      221,
+      345,
+      387
+    ],
+    [
+      42,
+      43,
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      42,
+      43,
+      221,
+      384,
+      387
+    ],
+    [
+      58,
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      42,
+      43,
+      221,
+      345,
+      357,
+      384,
+      387
+    ],
+    [
+      42,
+      43,
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      42,
+      43,
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      42,
+      43,
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      42,
+      43,
+      221,
+      387
+    ],
+    [
+      42,
+      43,
+      221,
+      345,
+      387
+    ],
+    [
+      221,
+      357,
+      384,
+      387
+    ],
+    [
+      221,
+      384,
+      387
+    ],
+    [
+      221,
+      345,
+      384,
+      387
+    ],
+    [
+      5,
+      40,
+      58,
+      209,
+      281,
+      286,
+      385,
+      388
+    ],
+    [
+      390
+    ],
+    [
+      44,
+      407
+    ],
+    [
+      384,
+      407
+    ],
+    [
+      5,
+      40,
+      58,
+      441
+    ],
+    [
+      40,
+      58,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      279,
+      280,
+      281,
+      286,
+      287,
+      293,
+      315,
+      316,
+      317,
+      318,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      342,
+      343,
+      344,
+      349,
+      350,
+      352,
+      355,
+      358,
+      359,
+      360,
+      381,
+      382,
+      385,
+      389,
+      441,
+      445
+    ],
+    [
+      446
+    ],
+    [
+      58,
+      446
+    ]
+  ],
+  "module_nodes_before_condensation": 686,
+  "scc_nodes": 449,
+  "edges": 955,
+  "nontrivial_sccs": 11
+}
